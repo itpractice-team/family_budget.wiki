@@ -1,4 +1,4 @@
-Заполняем информацию о своей **загруженности**, изучаем **план работ** и проведения лекций, анализируем **фич-лист** в Google таблице - https://docs.google.com/spreadsheets/d/1AH-Rh2iiuKsICWOPmflVhgbAuBJyLcWIEwZeXpxE3rs/edit#gid=220628564
+Заполняем информацию о своей **загруженности**, изучаем **план работ** и проведения лекций, анализируем **фич-лист** в Google таблице - https://docs.google.com/spreadsheets/d/1AH-Rh2iiuKsICWOPmflVhgbAuBJyLcWIEwZeXpxE3rs/edit#gid=716200309
 
 **Доска Миро** (пароль 12341234) - https://miro.com/app/board/uXjVMUs-r6k=/
 
